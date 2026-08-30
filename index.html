@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio id="birthdayMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MUSIC BUTTON -->
+<button class="music-btn" onclick="toggleMusic()" id="musicButton">
+    🎵
+</button>
+
+
+<!-- =====================================
+     OPENING
+===================================== -->
+
+<section id="opening" class="page active">
+
+    <div class="floating-hearts"></div>
+
+    <div class="opening-content">
+
+       <p class="small-text">
+    A little surprise for the most special woman... ❤️
+</p>
+
+<h1>
+    For My Mama
+</h1>
+
+<p class="opening-description">
+    Today is not just an ordinary day...
+    <br>
+    Today is the day my beautiful Mama was born. 🌷
+</p>
+
+        <button class="main-btn" onclick="openBirthday()">
+            Open Your Surprise 🎁
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     BIRTHDAY
+===================================== -->
+
+<section id="birthday" class="page">
+
+    <div class="confetti-container"></div>
+
+    <div class="birthday-content">
+
+        <p class="small-text">
+    Today is your special day, Mama ✨
+</p>
+
+<h1 class="birthday-title">
+    HAPPY
+    <span>BIRTHDAY MAMA</span>
+</h1>
+
+<div class="cake-emoji">
+    🎂
+</div>
+
+<h2>
+    To The Best Mama In The World ❤️
+</h2>
+
+<p class="birthday-text">
+    Selamat hari lahir, Mama. ❤️
+    <br><br>
+    Terima kasih sebab sentiasa ada,
+    sentiasa menjaga, menyayangi dan
+    menjadi tempat saya pulang.
+    <br><br>
+    Semoga Mama sentiasa diberikan
+    kesihatan, kebahagiaan, umur yang panjang
+    dan dipermudahkan dalam setiap urusan.
+</p>
+
+<button class="main-btn" onclick="showMemories()">
+    Kenangan Kita 📸
+</button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     MEMORIES
+===================================== -->
+
+<section id="memories" class="page">
+
+    <div class="section-container">
+
+        <p class="small-text">
+            A few beautiful moments...
+        </p>
+
+        <h1 class="section-title">
+            Our Memories 📸
+        </h1>
+
+        <div class="gallery">
+
+            <div class="photo-card">
+                <img src="gmb2.jpg"
+                     alt="Memory 1">
+                <div class="photo-caption">
+                    Beautiful moment ❤️
+                </div>
+            </div>
+
+            <div class="photo-card">
+                <img src="gmb1.jpg"
+                     alt="Memory 2">
+                <div class="photo-caption">
+                    One of my favourite memories ✨
+                </div>
+            </div>
+
+            <div class="photo-card">
+                <img src="gmb3.jpg"
+                     alt="Memory 3">
+                <div class="photo-caption">
+                    Always worth remembering 💕
+                </div>
+            </div>
+
+            <div class="photo-card">
+                <img src="gmb4.jpg"
+                     alt="Memory 4">
+                <div class="photo-caption">
+                    A moment to treasure 🌷
+                </div>
+            </div>
+
+        </div>
+
+        <button class="main-btn"
+                onclick="showLetter()">
+            Read Your Letter 💌
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     LETTER
+===================================== -->
+
+<section id="letter" class="page">
+
+    <div class="letter-wrapper">
+
+        <div class="envelope" id="envelope"
+             onclick="openLetterAnimation()">
+
+            <div class="envelope-top"></div>
+
+            <div class="envelope-body">
+
+                <div class="envelope-text">
+                    💌
+                    <br>
+                    Click Me
+                </div>
+
+            </div>
+
+        </div>
+
+
+       <div class="letter" id="letterPaper">
+
+    <div class="letter-decoration">
+        🌷
+    </div>
+
+    <h1>
+        Untuk Mama ❤️
+    </h1>
+
+    <p>
+        Assalamualaikum Mama,
+    </p>
+
+    <p>
+        Selamat hari lahir buat wanita yang paling
+        saya sayang dalam dunia ini. ❤️
+    </p>
+
+    <p>
+        Terima kasih Mama kerana telah membesarkan saya
+        dengan penuh kasih sayang, sabar melayan kerenah saya,
+        menjaga saya ketika sakit dan sentiasa mendoakan
+        saya walau dalam keadaan apa sekalipun.
+    </p>
+
+    <p>
+        Saya mungkin tak selalu cakap,
+        tapi saya sangat bersyukur kerana Allah
+        kurniakan saya seorang Mama yang begitu hebat.
+    </p>
+
+    <p>
+        Saya doakan semoga Mama sentiasa sihat,
+        dipanjangkan umur, dimurahkan rezeki,
+        diberikan ketenangan hati dan sentiasa
+        dikelilingi orang-orang yang menyayangi Mama.
+    </p>
+
+    <p>
+        Semoga semua impian dan doa Mama
+        dipermudahkan untuk menjadi kenyataan. ✨
+    </p>
+
+    <p>
+        Terima kasih untuk segala pengorbanan Mama.
+        Saya sayang Mama lebih daripada apa yang
+        mampu saya ungkapkan dengan kata-kata. ❤️
+    </p>
+
+    <p class="signature">
+        Selamat hari lahir, Mama. 🌷<br>
+        Saya sayang Mama selalu. ❤️
+    </p>
+
+</div>
+<button class="main-btn" onclick="showCake()">
+    🎂 Pergi Ke Kek
+</button>
+</section>
+
+
+<!-- =====================================
+     CAKE
+===================================== -->
+
+<section id="cake" class="page">
+
+    <div class="cake-container">
+<p class="small-text">
+    Untuk Mama yang tersayang ❤️
+</p>
+
+<h1 class="section-title">
+    Make A Wish, Mama 🎂
+</h1>
+
+<p class="instruction">
+    Tiup lilin dan buat satu hajat... ✨
+</p>
+
+        <!-- CAKE -->
+
+        <div class="cake">
+
+            <div class="candle candle1"
+                 onclick="blowCandle(this)">
+                <div class="flame">🔥</div>
+            </div>
+
+            <div class="candle candle2"
+                 onclick="blowCandle(this)">
+                <div class="flame">🔥</div>
+            </div>
+
+            <div class="candle candle3"
+                 onclick="blowCandle(this)">
+                <div class="flame">🔥</div>
+            </div>
+
+            <div class="icing">
+            </div>
+
+            <div class="cake-top">
+            </div>
+
+            <div class="cake-middle">
+            </div>
+
+            <div class="cake-bottom">
+            </div>
+
+        </div>
+
+
+        <p id="wishMessage"
+           class="wish-message">
+
+        </p>
+
+
+        <button class="main-btn"
+                onclick="finalSurprise()">
+            Final Surprise 💖
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FINAL
+===================================== -->
+
+<section id="final" class="page">
+
+    <div class="final-hearts"></div>
+
+    <div class="final-content">
+
+       <div class="big-heart">
+    ❤️
+</div>
+
+<h1>
+    Happy Birthday, Mama!
+</h1>
+
+<h2>
+    Terima kasih untuk segala-galanya. 🌷
+</h2>
+
+<p>
+    Semoga Mama sentiasa bahagia,
+    sihat dan dipanjangkan umur.
+    <br>
+    Saya sayang Mama sampai bila-bila. ❤️
+</p>
+
+<div class="final-message">
+
+    <span>🎂</span>
+    <span>🌷</span>
+    <span>❤️</span>
+    <span>🎁</span>
+    <span>✨</span>
+
+</div>
+
+<button class="main-btn"
+        onclick="restartWebsite()">
+    Tengok Semula ❤️
+</button>
+    </div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
